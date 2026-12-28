@@ -1,6 +1,6 @@
 import type { RequestHandler } from "express";
 import type { ZodType } from "zod";
-import { AppError } from "../utils/app-error.js";
+import { AppError } from "../lib/errors.js";
 
 type Schemas = { body?: ZodType; query?: ZodType; params?: ZodType };
 
