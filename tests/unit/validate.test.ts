@@ -2,7 +2,7 @@ import { jest } from "@jest/globals";
 import type { NextFunction, Request, Response } from "express";
 import { z } from "zod";
 import { validate } from "../../src/middlewares/validate.js";
-import { AppError } from "../../src/utils/app-error.js";
+import { AppError } from "../../src/lib/errors.js";
 
 const schema = z.object({
   name: z.string().min(1),

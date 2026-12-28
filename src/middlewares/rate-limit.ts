@@ -1,6 +1,6 @@
 import { rateLimit } from "express-rate-limit";
 import { env } from "../config/env.js";
-import { AppError } from "../utils/app-error.js";
+import { AppError } from "../lib/errors.js";
 
 export const globalRateLimit = rateLimit({
   windowMs: env.RATE_LIMIT_WINDOW_MS,
