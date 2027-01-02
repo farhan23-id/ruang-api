@@ -16,3 +16,8 @@ dist/
 src/generated/
 
 coverage/
+
+scripts/check-prisma.ts
+scripts/check-supabase-admin.ts
+scripts/get-token.ts
+scripts/supabase-auth-test.ts

@@ -29,3 +29,19 @@ Backend API untuk e-commerce RUANG, dibangun dengan Express, TypeScript, dan Pri
 ## Struktur folder
 
 Lihat `docs/` dan dokumen struktur folder tim. Kerangka lengkap diisi bertahap oleh tiket fitur.
+
+## Membuat akun admin
+
+1. Isi `ADMIN_EMAIL`, `ADMIN_PASSWORD` (minimal 8 karakter), dan `ADMIN_NAME` di `.env`.
+2. Jalankan:
+
+   ```bash
+   npm run admin:create
+   ```
+
+Catatan:
+
+- Aman dijalankan berulang kali.
+- Mengganti `ADMIN_PASSWORD` tidak mengubah password akun yang sudah admin.
+- Jika email sudah terdaftar dengan password lain, script berhenti tanpa mengubah role.
+- Script memakai service role key. Jalankan hanya di lingkungan tepercaya dan jangan commit `.env`.
