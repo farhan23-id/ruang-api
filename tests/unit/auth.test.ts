@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, jest } from "@jest/globals";
 import type { Request, Response } from "express";
-import type { } from "../../src/types/express.js";
+import type {} from "../../src/types/express.js";
 
 const getUser = jest.fn<(token: string) => Promise<unknown>>();
 const findUnique = jest.fn<(args: unknown) => Promise<unknown>>();
